@@ -16,7 +16,7 @@ Supporting infrastructure, cybersecurity & data programs in Jakarta. Always lear
 ## 🛠️ Tools I use
 **AI tools:** Claude, OpenAI,AI Google Studio, Generative AI assistants
 **Collaboration & meetings:** Zoom, Discord, meeting transcription tools
-**Learning focus:** AI · Data analysis · AI cybersecurity fundamentals · Vibe Codimg
+**Learning focus:** AI · Data analysis · AI cybersecurity fundamentals · Vibe Coding
 
 ## 📫 How to reach me
 - LinkedIn: [www.linkedin.com/in/rosemery-pauline]
