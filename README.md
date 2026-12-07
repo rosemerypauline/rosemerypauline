@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Rosemery 👋
+Supporting infrastructure, cybersecurity & data programs in Jakarta. Always learning. 🚀
 
-<!--
-**rosemerypauline/rosemerypauline** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔭 What I'm currently working on
+- 🤖 Supporting AI governance work: coordinating discussions and documentation on standards and evaluation frameworks for responsible AI
+- 🏢 Supporting data center industry governance: helping gather information needs and coordinate across stakeholders
+- 📝 Turning meetings, technical discussions, and policy drafts into clear reports and follow-ups
+- 🌱 Learning AI, data, and cybersecurity on the side to grow my technical skills
 
-Here are some ideas to get you started:
+## 🌱 Currently learning
+- 🤖 **Artificial Intelligence**:AI, Fundamental,  AI governance, machine learning basics, LLMs, and prompt engineering
+- 📊 **Data**: data analysis dan visualization
+- 🔐 **AI Cybersecurity**: AI security fundamentals, threat awareness, and safe coding practices
+- 🚀 **New technology**: keeping up with emerging tools and trends
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools I use
+**AI tools:** Claude, OpenAI, Generative AI assistants
+**Collaboration & meetings:** Zoom, meeting transcription tools
+**Learning focus:** AI · Data analysis · AI cybersecurity fundamentals
+
+## 📫 How to reach me
+- LinkedIn: [www.linkedin.com/in/rosemery-pauline]
+
