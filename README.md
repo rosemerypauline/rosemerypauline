@@ -17,7 +17,7 @@
 
 ### 🧭 The short version
 
-I work where **tech, policy and people** meet. Engineers speak in systems, regulators in frameworks, stakeholders in priorities. I help them all land on the same page (and then I write the page).
+I work where **tech, policy and people** meet. Engineers speak in systems, regulators in frameworks, stakeholders in priorities. I help them all land on the same page
 
 ---
 
