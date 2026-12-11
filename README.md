@@ -83,31 +83,6 @@ flowchart LR
 
 ---
 
-### 🏅 Milestones
-
-![Certifications](https://img.shields.io/badge/🎓_Certifications-13-F2C94C?style=for-the-badge)
-![Since](https://img.shields.io/badge/Learning_since-2023-2F81F7?style=for-the-badge)
-
-<details open>
-<summary><b>🤖 AI & Data Governance</b></summary>
-<br>
-
-
-<details>
-<summary><b>☁️ Cloud, Blockchain & Business</b></summary>
-<br>
-
-| Certification | Issuer | Date |
-|---|---|---|
-| Blockchain Fundamentals (12 hrs) | BrainmaticsID | Nov 2026 |
-| MBA Potential: Leadership and Management Mastery | Alison | Feb 2026 |
-| AWS Cloud Quest: Cloud Practitioner | Amazon Web Services | Nov 2023 |
-| Business Analysis Foundations | NASBA | Jul 2023 |
-
-</details>
----
-
-<div align="center">
 
 ### 📈 My GitHub at a glance
 
