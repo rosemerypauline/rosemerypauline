@@ -92,7 +92,6 @@ flowchart LR
 
 ### 📈 My GitHub at a glance
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rosemerypauline&show_icons=true&hide_border=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=rosemerypauline&hide_border=true" alt="GitHub streak" />
 
 <br><br>
