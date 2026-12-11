@@ -81,7 +81,52 @@ flowchart LR
 
 `AI` · `Data analysis` · `AI cybersecurity fundamentals` · `Vibe coding`
 
+---
 
+### 🏅 Milestones
+
+![Certifications](https://img.shields.io/badge/🎓_Certifications-13-F2C94C?style=for-the-badge)
+![Since](https://img.shields.io/badge/Learning_since-2023-2F81F7?style=for-the-badge)
+
+<details open>
+<summary><b>🤖 AI & Data Governance</b></summary>
+<br>
+
+| Certification | Issuer | Date |
+|---|---|---|
+| AI Agentic In-House Training (6 hrs) | BrainmaticsID | Dec 2026 |
+| Claude Academy: Claude 101 | Anthropic | Nov 2026 |
+| Generative AI Fundamentals (6 hrs) | BrainmaticsID | Nov 2026 |
+| AI Governance Fundamentals (12 hrs) | BrainmaticsID | Oct 2026 |
+| Data Governance Fundamentals | DataCamp | Sep 2026 |
+
+</details>
+
+<details>
+<summary><b>🔐 Cybersecurity</b></summary>
+<br>
+
+| Certification | Issuer | Date |
+|---|---|---|
+| ISO 27001:2022 ISMS Awareness Training | PT Genetika Solusi Bisnis | Nov 2026 |
+| Cybersecurity Awareness | HP LIFE | Oct 2024 |
+| Cybersecurity Foundations: Governance, Risk & Compliance | NASBA | Mar 2024 |
+| Cybersecurity Awareness: Cybersecurity Terminology | NASBA | Mar 2024 |
+
+</details>
+
+<details>
+<summary><b>☁️ Cloud, Blockchain & Business</b></summary>
+<br>
+
+| Certification | Issuer | Date |
+|---|---|---|
+| Blockchain Fundamentals (12 hrs) | BrainmaticsID | Nov 2026 |
+| MBA Potential: Leadership and Management Mastery | Alison | Feb 2026 |
+| AWS Cloud Quest: Cloud Practitioner | Amazon Web Services | Nov 2023 |
+| Business Analysis Foundations | NASBA | Jul 2023 |
+
+</details>
 ---
 
 <div align="center">
