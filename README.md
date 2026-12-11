@@ -72,6 +72,8 @@ flowchart LR
 
 ![Zoom](https://img.shields.io/badge/Zoom-0B5CFF?style=flat-square&logo=zoom&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
 ![Transcription](https://img.shields.io/badge/Meeting_transcription-555555?style=flat-square)
 
 **Learning focus**
