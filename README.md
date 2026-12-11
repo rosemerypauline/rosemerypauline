@@ -80,11 +80,6 @@ flowchart LR
 
 `AI` · `Data analysis` · `AI cybersecurity fundamentals` · `Vibe coding`
 
----
-
-### ⚡ Fun fact
-
-<!-- Add one line about you outside work: a hobby, a favourite food in Jakarta, anything human -->
 
 ---
 
