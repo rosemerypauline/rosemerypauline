@@ -92,28 +92,6 @@ flowchart LR
 <summary><b>🤖 AI & Data Governance</b></summary>
 <br>
 
-| Certification | Issuer | Date |
-|---|---|---|
-| AI Agentic In-House Training (6 hrs) | BrainmaticsID | Dec 2026 |
-| Claude Academy: Claude 101 | Anthropic | Nov 2026 |
-| Generative AI Fundamentals (6 hrs) | BrainmaticsID | Nov 2026 |
-| AI Governance Fundamentals (12 hrs) | BrainmaticsID | Oct 2026 |
-| Data Governance Fundamentals | DataCamp | Sep 2026 |
-
-</details>
-
-<details>
-<summary><b>🔐 Cybersecurity</b></summary>
-<br>
-
-| Certification | Issuer | Date |
-|---|---|---|
-| ISO 27001:2022 ISMS Awareness Training | PT Genetika Solusi Bisnis | Nov 2026 |
-| Cybersecurity Awareness | HP LIFE | Oct 2024 |
-| Cybersecurity Foundations: Governance, Risk & Compliance | NASBA | Mar 2024 |
-| Cybersecurity Awareness: Cybersecurity Terminology | NASBA | Mar 2024 |
-
-</details>
 
 <details>
 <summary><b>☁️ Cloud, Blockchain & Business</b></summary>
